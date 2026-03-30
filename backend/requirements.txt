@@ -1,0 +1,9 @@
+flask
+flask-cors
+pandas
+numpy
+statsmodels
+scikit-learn
+apscheduler
+flask-sqlalchemy
+psycopg2-binary     
